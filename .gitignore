@@ -1,0 +1,9 @@
+# Ignorar ambiente virtual
+venv/
+Scripts/
+Lib/
+Include/
+
+# Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
